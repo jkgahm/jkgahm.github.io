@@ -15,6 +15,12 @@
 
     "news": [
         {
+            "imagePath":[""],
+            "title":"Medical Image Analysis 논문 게재!",
+            "date":"2026.12.04",
+            "text":"본 연구실의 짠시닷(제1저자), 윤혜진(공동저자) 연구원의 연구 논문이 의료영상 분야 세계적 권위 저널인 Medical Image Analysis에 게재되었습니다.\n\n- 논문 제목: ASAM: Adaptive cortical surface representation via dynamic local aggregation and hybrid Attention–Mamba global modeling\n- 연구 요약: 대뇌 피질 표면의 국소적 기하 특징을 포착하는 동적 지역 집계 기법과 전역 문맥을 모델링하는 Attention–Mamba 하이브리드 구조를 결합한 ASAM 프레임워크를 제안했습니다.",
+            "link":"https://www.sciencedirect.com/science/article/pii/S1361841526004639?via%3Dihub"
+        },{
             "imagePath":["home/news/ShapeMI2026.jpg"],
             "title":"윤혜진 연구원, MICCAI 2026 국제학술대회 Workshop ShapMI 연구 발표",
             "date":"2026.09.27",

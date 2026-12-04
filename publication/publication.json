@@ -1,6 +1,15 @@
 {
     "publications":[
         {
+            "type":"journal",
+            "title":"ASAM: Adaptive cortical surface representation via dynamic local aggregation and hybrid Attention–Mamba global modeling", 
+            "authors":"Sy Dat Tran, Hye Jin Yoon, Jin Kyu Gahm, Alzheimer's Disease Neuroimaging Initiative (ADNI)",
+            "link":"https://www.sciencedirect.com/science/article/pii/S1361841526004639?via%3Dihub",
+            "pdf":"https://pdf.sciencedirectassets.com/272154/1-s2.0-S1361841526X20072/1-s2.0-S1361841526004639/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDmzGloWNhaFjHYSZ8%2FjWLTz%2FiEsjOMeggY3gi2HcDNMAIhAIoXcenYGIj7o68mJQbAdct8iYJFaKUIjeAs%2Fmpe%2FDHOKrIFCFsQBRoMMDU5MDAzNTQ2ODY1IgwOP5SLLPeSXFAoZXQqjwUSSmcNxqznbIfA6qWSxinjlXQnRJsUujDn0yaLu6grhDCpLPofn6oPkSv9qmmuYyZWj3VWMZF5kLInXRehOHZv54iHeyqpsQi7syWvYudFkn6k6wZ9gVXJF7DHDEisUt5p67y13%2BYFmg9mwYlAemn6%2Bly03MAiGONJVCbtfy9%2F8dd3yqAPiKO6sAOSFKuYbtr7HXZQgbZ98%2F8mX5Hj1y9uvqeIIvJL%2FRZ51%2BKIxamIA4zl55sm3AbzNY7eWcPyjQP6Z7giw47KVZ2%2FEqGyOEyasht7GU8tQg2dmVdZ3%2FuEvcFhGyJiFnmGFzM9Vb3Lg2rTPEvhdNtBl4LIFLQWzMNEAMShh1pOh49TtAjN2rlG3N008HTpTLvuo8GlzAnigGU6TFKaet%2FzaQVvJPHRKPJQzKdzePG%2BiJ0kIUKZUKpd3bFmOi%2BIKz1j1zvSBTzUY3%2B3FLBTmzU9kXnGS%2BVOwjMo02c5NSQ6I10%2BvSze52nU6TYaKo%2Fdf5CRi3WlRGTtIYkR1EHM6Z3SQ27ge7GRYSf9wcJTyeLoim4kh7wmd3y7CL7MIe2qfFuIgEA4mB5y6RXqFcDV%2FXfiQgkbZiIW90oSDt2N06W7o9G4vPlthm4m77qkrz17ybjiHpEyi3kNG7cj4WSSNwdihNJDOb2G05QsEWoYsSgiTMBBPojKOB85s0mraevC8yHV176eEatWCATIAMkz36OcoxYUpTniGuiOFW3WjYfByzv9K6SmKpk0GM6cCoRJy8TrK69DmU1CyTXo7rImZuXcm0DK0rHQlUnp2Xou1GzJFY9QEuiny9jFkPOIO6hzTK5uZN1HgmyKKebDxFYX5YCD7d0zWphWs%2BnmWhYciX8x69VXeicqYEYWMM6dw9gGOrABoF%2FqphpqEtsTt7vvx%2F6t7nGHVWGbOEfeJH3Y3305%2B%2B%2F8pTxS3u2lpDp9Mc9BYXoOp1%2BTjoW%2B85akOECkLVHeNYWlIMZmS4w6zmBLD4IDJpbjTTj%2B0QQhN7wqvJMcrrx%2BkoL1CkxhPeWDh2BENkiN0m9Nsp1VvgOEj3eMY7ne%2FqLiYowsDAcFsneotsei5IMU1C7rSgUQ9Q7EyVkaoiFpxV9KKR67kPDqouQDT4XKRW8%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261203T030251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY5FH26QA4%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=d67664b8e7c1592f7409d60a56835af6ab5aa7dc03b78be065fb28994108a39d&hash=63bbf0d0e26c9bca7ca58f7020e67c7332642612764a2fb0743ccecd790f2c40&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S1361841526004639&tid=spdf-b4815251-05be-47ec-92b8-13001e809596&sid=6400d44658485845332a84d49aa158d026a1gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=111d0e525008555b0152&rr=a63f55b63fca8a9c&cc=kr",
+            "academy":"Medical Image Analysis",
+            "volueIssuePage":"Volume 116",
+            "date":"2027"
+        },        {
             "type":"conference",
             "title":"MARBLE: Lightweight EEG-to-fMRI Translation via Mamba-Attention and ROI-Conditioned Decoding", 
             "authors":"Emil Kim, Jin Kyu Gahm",
