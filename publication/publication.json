@@ -28,7 +28,18 @@
             "academy":"Workshop on Shape in Medical Imaging at MICCAI 2026",
             "volueIssuePage":"",
             "date":"2026"
-        },{
+        },
+        {
+            "type":"journal",
+            "title":"Multiphase CT-based differentiation of cholangiocarcinoma using supervised contrastive learning",
+            "authors":"Hee Chang Lee, Woo Hyun Kim, Sung Hee Park, Hye Ji Lee, Jong Hyun Lee, Sung Yong Han, Giltae Song, Dong Uk Kim, Jin Kyu Gahm",
+            "link":"https://link.springer.com/article/10.1186/s12880-026-02835-w",
+            "pdf":"https://link.springer.com/content/pdf/10.1186/s12880-026-02835-w.pdf",
+            "academy":"BMC Medical Imaging",
+            "volueIssuePage":"Volume 26, Article 758",
+            "date":"2026"
+        }, 
+        {
             "type": "journal",
             "title": "Multi-Scale EEG Feature Extraction with Attention Mechanism for Seizure Detection",
             "authors": "Emil Kim, Yerassyl Kenes, Sy Dat Tran, Jin Kyu Gahm",
