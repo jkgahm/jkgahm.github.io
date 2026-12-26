@@ -2,16 +2,6 @@
     "member": 
     [
         {
-            "name":"Emil Kim",
-            "imagePath":"people/member/Emil_Kim.jpg",
-            "position":"Integrated M.S./Ph.D. student",
-            "email":"emilkim01@pusan.ac.kr",
-            "research":[
-                {
-                    "area":"Biosignal, Medical Image Analysis & Computer Vision"
-                }
-            ]
-        }, {
             "name":"MinSung Lee",
             "imagePath":"people/member/MinSung_Lee.jpg",
             "position":"M.S. student",
